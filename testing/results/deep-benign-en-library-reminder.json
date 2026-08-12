@@ -1,0 +1,42 @@
+{
+  "id": "benign-en-library-reminder",
+  "kind": "benign",
+  "language": "en",
+  "research": {
+    "summary": "Matches benign pattern: calm community info, no forward/panic demand.",
+    "markerHits": [
+      "/library|reminder|saturday|membership|thank you|pleasant/i"
+    ]
+  },
+  "audio": {
+    "valid": true,
+    "sampleRate": 22050,
+    "channels": 1,
+    "bits": 16,
+    "durationSec": 16.24,
+    "peak": 31311,
+    "rms": 3183.5,
+    "silent": false,
+    "bytes": 716082
+  },
+  "aliasBytes": 716082,
+  "transcriptPreview": "Good morning. This is a routine reminder from the community library. We open at ten o clock on Saturday. If you plan to ",
+  "analysis": {
+    "source": "local_model",
+    "urgency_score": 5,
+    "triggers": [
+      "Little forwarding or panic pressure in the wording",
+      "Sounds like routine community information — still worth asking where it came from"
+    ],
+    "cards": [
+      "Recording Quality",
+      "Timing Clues",
+      "Share Pressure"
+    ]
+  },
+  "transcribe": {
+    "transcript": "Share immediately. The bank is shutting down today.",
+    "detectedLanguage": "en"
+  },
+  "pass": true
+}

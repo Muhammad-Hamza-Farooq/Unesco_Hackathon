@@ -1,0 +1,34 @@
+{
+  "urgency_score": 5,
+  "manipulation_triggers": [
+    "Missing official source or date references",
+    "Emotional language pushing fast action"
+  ],
+  "socratic_cards": [
+    {
+      "title": "Recording Quality",
+      "question": "What emotion is this message (\"Good morning. This is a routine reminder from th…\") trying to create before you verify?"
+    },
+    {
+      "title": "Timing Clues",
+      "question": "Can you find the same claim on an official website, bank app, or known public channel?"
+    },
+    {
+      "title": "Share Pressure",
+      "question": "Does the delivery sound like a real announcement, or mainly pressure to forward fast?"
+    }
+  ],
+  "audio_explainer_script": "Listen carefully to how the message was recorded. Small details in sound and wording can help you decide whether to verify further.",
+  "language": "en",
+  "transcript": "Good morning. This is a routine reminder from the community library. We open at ten o clock on Saturday. If you plan to borrow books, please bring your membership card. Thank you and have a pleasant day.",
+  "source": "local_model",
+  "id": "5a4ca043-18b4-4b13-84da-58a600b08ae3",
+  "_meta": {
+    "id": "benign-en-library-reminder",
+    "kind": "benign",
+    "transcribe": {
+      "transcript": "Share immediately. The bank is shutting down today.",
+      "detectedLanguage": "en"
+    }
+  }
+}

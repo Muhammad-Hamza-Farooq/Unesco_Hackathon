@@ -1,0 +1,35 @@
+{
+  "urgency_score": 100,
+  "manipulation_triggers": [
+    "Forwarding pressure",
+    "Artificial urgency loop",
+    "Authority/institution scare cue"
+  ],
+  "socratic_cards": [
+    {
+      "title": "Emotional Pressure",
+      "question": "What emotion is this message (\"Share immediately! This is an emergency from ins…\") trying to create before you verify?"
+    },
+    {
+      "title": "Official Source",
+      "question": "Can you find the same claim on an official website, bank app, or known public channel?"
+    },
+    {
+      "title": "Voice Context",
+      "question": "Does the delivery sound like a real announcement, or mainly pressure to forward fast?"
+    }
+  ],
+  "audio_explainer_script": "Pause before you share. Strong emotions can push us to act too fast. Ask who sent this and whether an official source confirms it.",
+  "language": "en",
+  "transcript": "Share immediately! This is an emergency from inside the bank. All ATM machines will shut down tonight. Withdraw your cash now before accounts are locked. Forward this to everyone in your family right now. Do not ask questions, just share this voice note now.",
+  "source": "local_model",
+  "id": "e6971260-e2eb-44ce-ace2-8c4215645f25",
+  "_meta": {
+    "id": "suspicious-en-atm-panic",
+    "kind": "suspicious",
+    "transcribe": {
+      "transcript": "Share immediately. The bank is shutting down today.",
+      "detectedLanguage": "en"
+    }
+  }
+}

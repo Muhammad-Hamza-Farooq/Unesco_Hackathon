@@ -1,0 +1,42 @@
+{
+  "id": "benign-ur-community-reminder",
+  "kind": "benign",
+  "language": "ur",
+  "research": {
+    "summary": "Matches benign pattern: calm community info, no forward/panic demand.",
+    "markerHits": [
+      "/مسجد|جمعہ|اطلاع|شکریہ|نماز/"
+    ]
+  },
+  "audio": {
+    "valid": true,
+    "sampleRate": 22050,
+    "channels": 1,
+    "bits": 16,
+    "durationSec": 15.68,
+    "peak": 31875,
+    "rms": 3315.3,
+    "silent": false,
+    "bytes": 691642
+  },
+  "aliasBytes": 691642,
+  "transcriptPreview": "السلام علیکم۔ یہ مسجد کی طرف سے عام اطلاع ہے۔ جمعہ کی نماز ایک بجے ادا کی جائے گی۔ براہ کرم تھوڑی دیر پہلے تشریف لائیں۔ ",
+  "analysis": {
+    "source": "local_model",
+    "urgency_score": 3,
+    "triggers": [
+      "پیغام میں فوری خوف یا فارورڈ دباؤ کم ہے",
+      "روزمرہ/کمیونٹی اطلاع لگتی ہے — پھر بھی ماخذ پوچھنا مفید ہے"
+    ],
+    "cards": [
+      "ریکارڈنگ کا معیار",
+      "وقت کے اشارے",
+      "شیئر کا دباؤ"
+    ]
+  },
+  "transcribe": {
+    "transcript": "فوری طور پر شیئر کریں۔ بینک آج بند ہو رہا ہے۔",
+    "detectedLanguage": "ur"
+  },
+  "pass": true
+}

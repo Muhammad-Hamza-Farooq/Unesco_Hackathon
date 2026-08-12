@@ -1,0 +1,46 @@
+{
+  "id": "suspicious-ur-atm-panic",
+  "kind": "suspicious",
+  "language": "ur",
+  "research": {
+    "summary": "Matches MIL literature: urgency + forwarding pressure + authority/insider framing + institutional scare.",
+    "markerHits": [
+      "/شیئر|فارورڈ/",
+      "/فوری|فوراً|ابھی/",
+      "/بینک|اے\\s*ٹی\\s*ایم|اکاؤنٹ|لاک/",
+      "/اندر سے|سوال مت/"
+    ]
+  },
+  "audio": {
+    "valid": true,
+    "sampleRate": 22050,
+    "channels": 1,
+    "bits": 16,
+    "durationSec": 16.49,
+    "peak": 31296,
+    "rms": 3168.1,
+    "silent": false,
+    "bytes": 727412
+  },
+  "aliasBytes": 727412,
+  "transcriptPreview": "یہ بینک کے اندر سے فوری خبر ہے۔ آج رات تمام اے ٹی ایم بند ہو جائیں گے۔ اپنا پیسہ ابھی نکال لیں ورنہ اکاؤنٹ لاک ہو سکتا ہ",
+  "analysis": {
+    "source": "local_model",
+    "urgency_score": 100,
+    "triggers": [
+      "فوری شیئر/فارورڈ کا دباؤ",
+      "ادارہ جاتی خوف کا اشارہ",
+      "اندرونی ذریعہ / بغیر سوال دباؤ"
+    ],
+    "cards": [
+      "جذباتی دباؤ",
+      "سرکاری ذریعہ",
+      "آواز کا انداز"
+    ]
+  },
+  "transcribe": {
+    "transcript": "فوری طور پر شیئر کریں۔ بینک آج بند ہو رہا ہے۔",
+    "detectedLanguage": "ur"
+  },
+  "pass": true
+}

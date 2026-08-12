@@ -1,0 +1,187 @@
+{
+  "ranAt": "2026-08-09T13:58:17.764Z",
+  "researchBasis": [
+    "WhatsApp audio misinformation patterns: urgency, emotional panic, authority claims, forward pressure (Harvard Kennedy Misinfo Review / Lebanon WhatsApp study).",
+    "Bank ATM/shutdown panic forwards: share-now + withdraw-now + missing official channel (recent Access Bank shutdown rumor pattern, 2026).",
+    "UNESCO MIL framing: ask critical questions; do not issue true/false verdicts in product output."
+  ],
+  "samples": [
+    {
+      "id": "suspicious-en-atm-panic",
+      "kind": "suspicious",
+      "language": "en",
+      "research": {
+        "summary": "Matches MIL literature: urgency + forwarding pressure + authority/insider framing + institutional scare.",
+        "markerHits": [
+          "/share|forward/i",
+          "/urgent|emergency|immediately|right now|tonight/i",
+          "/atm|bank|account|withdraw|lock/i",
+          "/inside the bank|do not ask|listen carefully/i"
+        ]
+      },
+      "audio": {
+        "valid": true,
+        "sampleRate": 22050,
+        "channels": 1,
+        "bits": 16,
+        "durationSec": 16.88,
+        "peak": 25836,
+        "rms": 2953.4,
+        "silent": false,
+        "bytes": 744516
+      },
+      "aliasBytes": 744516,
+      "transcriptPreview": "Share immediately! This is an emergency from inside the bank. All ATM machines will shut down tonight. Withdraw your cas",
+      "analysis": {
+        "source": "local_model",
+        "urgency_score": 100,
+        "triggers": [
+          "Forwarding pressure",
+          "Artificial urgency loop",
+          "Authority/institution scare cue"
+        ],
+        "cards": [
+          "Emotional Pressure",
+          "Official Source",
+          "Voice Context"
+        ]
+      },
+      "transcribe": {
+        "transcript": "Share immediately. The bank is shutting down today.",
+        "detectedLanguage": "en"
+      },
+      "pass": true
+    },
+    {
+      "id": "benign-en-library-reminder",
+      "kind": "benign",
+      "language": "en",
+      "research": {
+        "summary": "Matches benign pattern: calm community info, no forward/panic demand.",
+        "markerHits": [
+          "/library|reminder|saturday|membership|thank you|pleasant/i"
+        ]
+      },
+      "audio": {
+        "valid": true,
+        "sampleRate": 22050,
+        "channels": 1,
+        "bits": 16,
+        "durationSec": 16.24,
+        "peak": 31311,
+        "rms": 3183.5,
+        "silent": false,
+        "bytes": 716082
+      },
+      "aliasBytes": 716082,
+      "transcriptPreview": "Good morning. This is a routine reminder from the community library. We open at ten o clock on Saturday. If you plan to ",
+      "analysis": {
+        "source": "local_model",
+        "urgency_score": 5,
+        "triggers": [
+          "Little forwarding or panic pressure in the wording",
+          "Sounds like routine community information — still worth asking where it came from"
+        ],
+        "cards": [
+          "Recording Quality",
+          "Timing Clues",
+          "Share Pressure"
+        ]
+      },
+      "transcribe": {
+        "transcript": "Share immediately. The bank is shutting down today.",
+        "detectedLanguage": "en"
+      },
+      "pass": true
+    },
+    {
+      "id": "suspicious-ur-atm-panic",
+      "kind": "suspicious",
+      "language": "ur",
+      "research": {
+        "summary": "Matches MIL literature: urgency + forwarding pressure + authority/insider framing + institutional scare.",
+        "markerHits": [
+          "/شیئر|فارورڈ/",
+          "/فوری|فوراً|ابھی/",
+          "/بینک|اے\\s*ٹی\\s*ایم|اکاؤنٹ|لاک/",
+          "/اندر سے|سوال مت/"
+        ]
+      },
+      "audio": {
+        "valid": true,
+        "sampleRate": 22050,
+        "channels": 1,
+        "bits": 16,
+        "durationSec": 16.49,
+        "peak": 31296,
+        "rms": 3168.1,
+        "silent": false,
+        "bytes": 727412
+      },
+      "aliasBytes": 727412,
+      "transcriptPreview": "یہ بینک کے اندر سے فوری خبر ہے۔ آج رات تمام اے ٹی ایم بند ہو جائیں گے۔ اپنا پیسہ ابھی نکال لیں ورنہ اکاؤنٹ لاک ہو سکتا ہ",
+      "analysis": {
+        "source": "local_model",
+        "urgency_score": 100,
+        "triggers": [
+          "فوری شیئر/فارورڈ کا دباؤ",
+          "ادارہ جاتی خوف کا اشارہ",
+          "اندرونی ذریعہ / بغیر سوال دباؤ"
+        ],
+        "cards": [
+          "جذباتی دباؤ",
+          "سرکاری ذریعہ",
+          "آواز کا انداز"
+        ]
+      },
+      "transcribe": {
+        "transcript": "فوری طور پر شیئر کریں۔ بینک آج بند ہو رہا ہے۔",
+        "detectedLanguage": "ur"
+      },
+      "pass": true
+    },
+    {
+      "id": "benign-ur-community-reminder",
+      "kind": "benign",
+      "language": "ur",
+      "research": {
+        "summary": "Matches benign pattern: calm community info, no forward/panic demand.",
+        "markerHits": [
+          "/مسجد|جمعہ|اطلاع|شکریہ|نماز/"
+        ]
+      },
+      "audio": {
+        "valid": true,
+        "sampleRate": 22050,
+        "channels": 1,
+        "bits": 16,
+        "durationSec": 15.68,
+        "peak": 31875,
+        "rms": 3315.3,
+        "silent": false,
+        "bytes": 691642
+      },
+      "aliasBytes": 691642,
+      "transcriptPreview": "السلام علیکم۔ یہ مسجد کی طرف سے عام اطلاع ہے۔ جمعہ کی نماز ایک بجے ادا کی جائے گی۔ براہ کرم تھوڑی دیر پہلے تشریف لائیں۔ ",
+      "analysis": {
+        "source": "local_model",
+        "urgency_score": 3,
+        "triggers": [
+          "پیغام میں فوری خوف یا فارورڈ دباؤ کم ہے",
+          "روزمرہ/کمیونٹی اطلاع لگتی ہے — پھر بھی ماخذ پوچھنا مفید ہے"
+        ],
+        "cards": [
+          "ریکارڈنگ کا معیار",
+          "وقت کے اشارے",
+          "شیئر کا دباؤ"
+        ]
+      },
+      "transcribe": {
+        "transcript": "فوری طور پر شیئر کریں۔ بینک آج بند ہو رہا ہے۔",
+        "detectedLanguage": "ur"
+      },
+      "pass": true
+    }
+  ],
+  "failed": []
+}

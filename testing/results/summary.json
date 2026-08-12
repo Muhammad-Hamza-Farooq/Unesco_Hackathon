@@ -1,0 +1,32 @@
+{
+  "ranAt": "2026-08-09T13:56:46.707Z",
+  "baseUrl": "http://localhost:3000",
+  "passed": [
+    {
+      "id": "suspicious-en-atm-panic",
+      "kind": "suspicious",
+      "source": "local_model",
+      "urgency_score": 100
+    },
+    {
+      "id": "benign-en-library-reminder",
+      "kind": "benign",
+      "source": "local_model",
+      "urgency_score": 5
+    },
+    {
+      "id": "suspicious-ur-atm-panic",
+      "kind": "suspicious",
+      "source": "local_model",
+      "urgency_score": 100
+    },
+    {
+      "id": "benign-ur-community-reminder",
+      "kind": "benign",
+      "source": "local_model",
+      "urgency_score": 3
+    }
+  ],
+  "failed": [],
+  "historyCount": 20
+}

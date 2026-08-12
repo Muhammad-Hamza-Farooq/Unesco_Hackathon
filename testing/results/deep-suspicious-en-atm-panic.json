@@ -1,0 +1,46 @@
+{
+  "id": "suspicious-en-atm-panic",
+  "kind": "suspicious",
+  "language": "en",
+  "research": {
+    "summary": "Matches MIL literature: urgency + forwarding pressure + authority/insider framing + institutional scare.",
+    "markerHits": [
+      "/share|forward/i",
+      "/urgent|emergency|immediately|right now|tonight/i",
+      "/atm|bank|account|withdraw|lock/i",
+      "/inside the bank|do not ask|listen carefully/i"
+    ]
+  },
+  "audio": {
+    "valid": true,
+    "sampleRate": 22050,
+    "channels": 1,
+    "bits": 16,
+    "durationSec": 16.88,
+    "peak": 25836,
+    "rms": 2953.4,
+    "silent": false,
+    "bytes": 744516
+  },
+  "aliasBytes": 744516,
+  "transcriptPreview": "Share immediately! This is an emergency from inside the bank. All ATM machines will shut down tonight. Withdraw your cas",
+  "analysis": {
+    "source": "local_model",
+    "urgency_score": 100,
+    "triggers": [
+      "Forwarding pressure",
+      "Artificial urgency loop",
+      "Authority/institution scare cue"
+    ],
+    "cards": [
+      "Emotional Pressure",
+      "Official Source",
+      "Voice Context"
+    ]
+  },
+  "transcribe": {
+    "transcript": "Share immediately. The bank is shutting down today.",
+    "detectedLanguage": "en"
+  },
+  "pass": true
+}

@@ -1,0 +1,124 @@
+{
+  "templates": [
+    {
+      "id": "emotional-trigger-en",
+      "category": "emotional_trigger",
+      "urgency_range": [60, 100],
+      "socratic_cards": [
+        {
+          "title": "Emotional Pressure",
+          "question": "What emotion is this message trying to create in you right now — fear, anger, or urgency?"
+        },
+        {
+          "title": "Official Source",
+          "question": "Can you find the same claim on an official government or bank website?"
+        },
+        {
+          "title": "Voice Context",
+          "question": "Does the voice sound like a real announcement, or like someone reading a script?"
+        }
+      ],
+      "audio_explainer_script": "Pause before you share. Strong emotions can push us to act too fast. Ask who sent this and whether an official source confirms it."
+    },
+    {
+      "id": "source-check-en",
+      "category": "source_verification",
+      "urgency_range": [30, 59],
+      "socratic_cards": [
+        {
+          "title": "Who Said It?",
+          "question": "Who is the original speaker, and can you verify their identity?"
+        },
+        {
+          "title": "Primary Evidence",
+          "question": "What document, date, or official channel supports this claim?"
+        },
+        {
+          "title": "Forwarding Chain",
+          "question": "Was this message forwarded many times without a clear original source?"
+        }
+      ],
+      "audio_explainer_script": "Before you believe or forward, trace the message back to its original source. Missing evidence is a sign to slow down."
+    },
+    {
+      "id": "acoustic-context-en",
+      "category": "acoustic_context",
+      "urgency_range": [0, 29],
+      "socratic_cards": [
+        {
+          "title": "Recording Quality",
+          "question": "Does the background noise or editing suggest this was recorded in a real setting?"
+        },
+        {
+          "title": "Timing Clues",
+          "question": "Does the message mention dates or events you can cross-check today?"
+        },
+        {
+          "title": "Share Pressure",
+          "question": "Is the message asking you to share quickly instead of verifying first?"
+        }
+      ],
+      "audio_explainer_script": "Listen carefully to how the message was recorded. Small details in sound and wording can help you decide whether to verify further."
+    },
+    {
+      "id": "emotional-trigger-ur",
+      "category": "emotional_trigger",
+      "urgency_range": [60, 100],
+      "socratic_cards": [
+        {
+          "title": "جذباتی دباؤ",
+          "question": "کیا یہ پیغام آپ میں خوف، غصہ یا جلدی کرنے کا احساس پیدا کر رہا ہے؟"
+        },
+        {
+          "title": "سرکاری ذریعہ",
+          "question": "کیا آپ یہی بات کسی سرکاری ویب سائٹ یا بینک کے اعلان میں دیکھ سکتے ہیں؟"
+        },
+        {
+          "title": "آواز کا انداز",
+          "question": "کیا آواز حقیقی اعلان جیسی لگتی ہے یا کسی نے اسکرپٹ پڑھا ہے؟"
+        }
+      ],
+      "audio_explainer_script": "شیئر کرنے سے پہلے رک جائیں۔ جذبات ہمیں جلدی فیصلہ کرنے پر مجبور کر سکتے ہیں۔ پہلے پوچھیں کہ یہ کہاں سے آیا ہے۔"
+    },
+    {
+      "id": "source-check-ur",
+      "category": "source_verification",
+      "urgency_range": [30, 59],
+      "socratic_cards": [
+        {
+          "title": "کہنے والا کون؟",
+          "question": "اصل بولنے والے کی شناخت کیا ہے اور کیا وہ قابلِ تصدیق ہے؟"
+        },
+        {
+          "title": "ثبوت",
+          "question": "اس دعوے کی حمایت کرنے والا کوئی دستاویز، تاریخ یا سرکاری چینل ہے؟"
+        },
+        {
+          "title": "فارورڈ زنجیر",
+          "question": "کیا یہ پیغام بغیر اصل ذریعے کے کئی بار فارورڈ ہوا ہے؟"
+        }
+      ],
+      "audio_explainer_script": "یقین یا فارورڈ کرنے سے پہلے پیغام کے اصل ذریعے تک پہنچنے کی کوشش کریں۔ ثبوت نہ ہونا سست رفتار کا اشارہ ہے۔"
+    },
+    {
+      "id": "acoustic-context-ur",
+      "category": "acoustic_context",
+      "urgency_range": [0, 29],
+      "socratic_cards": [
+        {
+          "title": "ریکارڈنگ کا معیار",
+          "question": "کیا پس منظر کی آواز یا ترمیم سے لگتا ہے کہ یہ حقیقی جگہ پر ریکارڈ ہوا؟"
+        },
+        {
+          "title": "وقت کے اشارے",
+          "question": "کیا پیغام میں ایسی تاریخیں یا واقعات ہیں جن کی آج تصدیق ہو سکے؟"
+        },
+        {
+          "title": "شیئر کا دباؤ",
+          "question": "کیا پیغام آپ سے تصدیق سے پہلے فوراً شیئر کرنے کو کہہ رہا ہے؟"
+        }
+      ],
+      "audio_explainer_script": "غور سے سنیں کہ پیغام کیسے ریکارڈ ہوا۔ آواز اور الفاظ کی چھوٹی تفصیلات تصدیق کے لیے مددگار ہو سکتی ہیں۔"
+    }
+  ]
+}
