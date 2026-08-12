@@ -1,0 +1,15 @@
+# Keep deploys small — never upload local ML weights or caches
+models
+.node_modules
+.next
+.git
+data/*.db
+data/*.db-*
+.claude
+.cursor
+testing/audio
+testing/results
+*.onnx
+*.bin
+.env*
+!.env.local.example

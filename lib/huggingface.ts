@@ -19,13 +19,13 @@ export async function detectVoiceAuthenticityLocal(
     };
   }
 
-  const view = new Uint8Array(audio.buffer, audio.byteOffset, audio.byteLength);
+  const body = Buffer.from(audio);
 
   try {
     const response = await fetch(`${base.replace(/\/$/, "")}/classify`, {
       method: "POST",
       headers: { "Content-Type": mimeType },
-      body: view,
+      body,
     });
     const raw = await response.json().catch(() => null);
 
@@ -154,7 +154,7 @@ export async function detectVoiceAuthenticityHF(
     };
   }
 
-  const view = new Uint8Array(audio.buffer, audio.byteOffset, audio.byteLength);
+  const body = Buffer.from(audio);
 
   const call = async () =>
     fetch(modelUrl(), {
@@ -163,7 +163,7 @@ export async function detectVoiceAuthenticityHF(
         Authorization: `Bearer ${apiKey}`,
         "Content-Type": mimeType,
       },
-      body: view,
+      body,
     });
 
   try {

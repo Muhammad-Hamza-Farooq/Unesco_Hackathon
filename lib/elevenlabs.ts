@@ -133,8 +133,11 @@ export async function detectVoiceAuthenticity(
 
   try {
     const form = new FormData();
-    const view = new Uint8Array(audio.buffer, audio.byteOffset, audio.byteLength);
-    form.append("file", new Blob([view], { type: mimeType }), filename);
+    form.append(
+      "file",
+      new Blob([Buffer.from(audio)], { type: mimeType }),
+      filename,
+    );
 
     const response = await fetch(CLASSIFIER_URL, {
       method: "POST",

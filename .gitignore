@@ -62,3 +62,4 @@ public/swe-worker-development.js
 # editor / agent
 .claude/
 .cursor/
+.vercel

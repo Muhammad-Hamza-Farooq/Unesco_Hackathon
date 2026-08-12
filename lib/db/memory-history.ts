@@ -16,9 +16,9 @@ function fromResult(
     audioExplainerScript: result.audio_explainer_script,
     language: result.language,
     source: result.source,
-    transcript: result.transcript,
+    transcript: result.transcript ?? null,
     status: options?.status ?? "complete",
-    queueId: options?.queueId,
+    queueId: options?.queueId ?? null,
     createdAt: options?.createdAt ?? result.createdAt ?? now,
     updatedAt: now,
   };
