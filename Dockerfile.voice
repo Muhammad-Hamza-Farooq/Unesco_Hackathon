@@ -1,0 +1,32 @@
+# Voice authenticity microservice (PyTorch + transformers).
+# Deploy this on Railway/Render — NOT on Vercel (model is too large for serverless).
+
+FROM python:3.11-slim-bookworm
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    libsndfile1 ffmpeg \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+COPY requirements.txt .
+# CPU torch wheel keeps the image smaller than default CUDA builds.
+RUN pip install --no-cache-dir --upgrade pip \
+    && pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu \
+    && pip install --no-cache-dir -r requirements.txt
+
+COPY voice_service.py .
+
+ENV HOST=0.0.0.0
+ENV PORT=8000
+ENV VOICE_MODEL=mo-thecreator/Deepfake-audio-detection
+ENV HF_HOME=/app/.cache/huggingface
+# Prefetch model weights into the image so first request is warm-ish after boot.
+RUN python -c "from transformers import AutoFeatureExtractor, AutoModelForAudioClassification; \
+ m='mo-thecreator/Deepfake-audio-detection'; \
+ AutoFeatureExtractor.from_pretrained(m); \
+ AutoModelForAudioClassification.from_pretrained(m); \
+ print('model cached')"
+
+EXPOSE 8000
+CMD ["python", "-u", "voice_service.py"]

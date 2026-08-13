@@ -1,12 +1,14 @@
 # Python deps for VORA voice-authenticity service (voice_service.py)
 # Install:  pip install -r requirements.txt
 # Run:      python voice_service.py
+#
+# Note: install torch separately for CPU/GPU as needed, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
 
 numpy>=1.24.0,<3
 soundfile>=0.12.1
 librosa>=0.10.0
 transformers>=4.40.0
-torch>=2.1.0
-# Optional helpers used by some transformers audio pipelines
+# torch is installed in Dockerfile.voice (CPU wheel); for local: pip install torch
 safetensors>=0.4.0
 huggingface-hub>=0.20.0

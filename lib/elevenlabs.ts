@@ -99,20 +99,18 @@ export async function detectVoiceAuthenticity(
   mimeType = "audio/webm",
 ): Promise<VoiceAuthenticityResult> {
   // Provider routing with fall-through:
-  //   1. Local offline model service (VOICE_SERVICE_URL) — skip on Vercel
-  //   2. Hugging Face Inference API (same model id as voice_service.py)
+  //   1. Voice model HTTP service (local or remote — e.g. Railway)
+  //   2. Hugging Face Inference API (only if the model is serverless-hosted)
   //   3. ElevenLabs AI Speech Classifier (ELEVENLABS_API_KEY)
   const voiceServiceUrl = process.env.VOICE_SERVICE_URL?.trim();
-  const onVercel = process.env.VERCEL === "1";
-  const localUrlUsable =
-    Boolean(voiceServiceUrl) &&
-    !onVercel &&
-    !/localhost|127\.0\.0\.1/i.test(voiceServiceUrl!);
+  // On Vercel, skip only loopback URLs — remote hosts (Railway/Render) are OK.
+  const voiceUrlUsable =
+    Boolean(voiceServiceUrl) && !/localhost|127\.0\.0\.1/i.test(voiceServiceUrl!);
 
-  if (localUrlUsable) {
+  if (voiceUrlUsable) {
     const local = await detectVoiceAuthenticityLocal(audio, mimeType);
     if (local.available) return local;
-    console.warn("Local voice service unavailable, trying cloud providers:", local.detail);
+    console.warn("Voice service unavailable, trying cloud providers:", local.detail);
   }
 
   if (process.env.HF_API_KEY) {

@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: vora-voice
+    runtime: docker
+    dockerfilePath: ./Dockerfile.voice
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: VOICE_MODEL
+        value: mo-thecreator/Deepfake-audio-detection

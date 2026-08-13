@@ -219,8 +219,11 @@ class Handler(BaseHTTPRequestHandler):
 
 def main():
     load_model()  # warm up before accepting traffic
-    server = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
-    print(f"[voice_service] listening on http://127.0.0.1:{PORT}", flush=True)
+    # 0.0.0.0 required for Railway/Render/Docker; localhost is fine for local demos.
+    host = os.environ.get("HOST", "0.0.0.0")
+    port = int(os.environ.get("PORT", os.environ.get("VOICE_SERVICE_PORT", "8000")))
+    server = ThreadingHTTPServer((host, port), Handler)
+    print(f"[voice_service] listening on http://{host}:{port}", flush=True)
     try:
         server.serve_forever()
     except KeyboardInterrupt:
